@@ -18,7 +18,7 @@ if you want to know anything about this or just pose a idea.
 
 you can make a discussion in the github repo 
 ​
-If you want to help out you can join the discord using this link [https://discord.gg/w35BqQp].
+If you want to help out you can join the discord using this link https://discord.gg/w35BqQp.
 
  The project information is in the "opennbs-forum" channel, and the title is "OpenNoteBlockStudioVR Edition".
 
