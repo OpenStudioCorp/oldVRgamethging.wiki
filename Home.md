@@ -2,7 +2,7 @@
 
 Welcome to OpenNoteBlockStudioVR's official documentation
 
-![](https://github.com/charlie-sans/Open-NBS-VR/blob/main/Images/NoteBlockStudiologo.jpg)
+https://github.com/charlie-sans/Open-NBS-VR/blob/main/Images/image-6.png_1.png
 
 Welcome to the main area.
 
