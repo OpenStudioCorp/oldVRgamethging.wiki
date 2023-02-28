@@ -3,9 +3,10 @@
 
 Welcome to OpenNoteBlockStudioVR's official documentation
 
-<figure><img src=".gitbook/assets/image-6.png_1.png" alt=""><figcaption></figcaption></figure>
+![].gitbook/assets/image-6.png_1.png
 
-Welcome to the main area.\
+Welcome to the main area.
+
 This place is still being built so things may change.
 
 our wonderful helpers will try their best to get this place in top working condition.
