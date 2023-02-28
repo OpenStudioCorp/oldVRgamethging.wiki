@@ -1,9 +1,8 @@
-
 # introduction To VR
 
 Welcome to OpenNoteBlockStudioVR's official documentation
 
-![].gitbook/assets/image-6.png_1.png
+![](https://github.com/charlie-sans/Open-NBS-VR/blob/main/Images/NoteBlockStudiologo.jpg)
 
 Welcome to the main area.
 
